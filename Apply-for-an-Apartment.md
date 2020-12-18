@@ -4,5 +4,5 @@ Click the apply link on the homepage or the `floorplan` link on the menu bar and
 
 ****
 
-![](https://rajnarayanan.com/images/acmeapartmentswiki/applyfp.jpg#2)
+![](https://rajnarayanan.com/images/acmeapartmentswiki/applyfp.jpg?)
 
